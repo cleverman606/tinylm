@@ -1,0 +1,16 @@
+step 100/1500 loss 1.178 elapsed 1.2m
+step 200/1500 loss 1.136 elapsed 2.0m
+step 300/1500 loss 1.127 elapsed 2.9m
+step 400/1500 loss 1.203 elapsed 3.7m
+step 500/1500 loss 1.096 elapsed 4.5m
+step 600/1500 loss 1.207 elapsed 5.4m
+step 700/1500 loss 1.136 elapsed 6.2m
+step 800/1500 loss 1.059 elapsed 7.0m
+step 900/1500 loss 1.048 elapsed 7.9m
+step 1000/1500 loss 1.123 elapsed 8.7m
+step 1100/1500 loss 1.029 elapsed 9.6m
+step 1200/1500 loss 1.062 elapsed 10.4m
+step 1300/1500 loss 1.026 elapsed 11.3m
+step 1400/1500 loss 1.033 elapsed 12.1m
+step 1500/1500 loss 1.070 elapsed 13.0m
+DONE saved /home/user/tinylm/out/qa_model.pt in 13.0m

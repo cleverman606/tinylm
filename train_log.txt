@@ -1,0 +1,407 @@
+device=cpu threads=4 params=7.16M train_tokens=148.8M config={'vocab_size': 4096, 'dim': 288, 'n_layers': 6, 'n_heads': 6, 'n_kv_heads': 6, 'hidden_dim': 768, 'max_seq_len': 256, 'rope_theta': 10000.0, 'norm_eps': 1e-05, 'dropout': 0.0}
+step 50/0 loss 6.304 lr 1.70e-04 12,598 tok/s elapsed 0.5m
+0.64s/step, 12,758 tok/s -> max_steps=16820 (~138M tokens)
+step 100/16820 loss 4.443 lr 3.37e-04 12,039 tok/s elapsed 1.1m
+step 150/16820 loss 3.766 lr 5.03e-04 13,474 tok/s elapsed 1.6m
+step 200/16820 loss 3.391 lr 6.70e-04 14,105 tok/s elapsed 2.1m
+step 250/16820 loss 3.244 lr 8.37e-04 13,798 tok/s elapsed 2.6m
+EVAL step 250 val_loss 3.1254 ppl 22.77
+step 300/16820 loss 3.015 lr 1.00e-03 11,797 tok/s elapsed 3.2m
+step 350/16820 loss 2.872 lr 1.00e-03 13,780 tok/s elapsed 3.7m
+step 400/16820 loss 2.660 lr 1.00e-03 13,960 tok/s elapsed 4.2m
+step 450/16820 loss 2.642 lr 1.00e-03 13,809 tok/s elapsed 4.7m
+step 500/16820 loss 2.605 lr 1.00e-03 12,813 tok/s elapsed 5.2m
+EVAL step 500 val_loss 2.5567 ppl 12.89
+step 550/16820 loss 2.515 lr 9.99e-04 11,980 tok/s elapsed 5.8m
+step 600/16820 loss 2.531 lr 9.99e-04 13,381 tok/s elapsed 6.3m
+step 650/16820 loss 2.480 lr 9.99e-04 13,336 tok/s elapsed 6.8m
+step 700/16820 loss 2.435 lr 9.99e-04 14,062 tok/s elapsed 7.3m
+step 750/16820 loss 2.344 lr 9.98e-04 12,557 tok/s elapsed 7.8m
+EVAL step 750 val_loss 2.3302 ppl 10.28
+step 800/16820 loss 2.345 lr 9.98e-04 9,992 tok/s elapsed 8.5m
+step 850/16820 loss 2.243 lr 9.98e-04 14,340 tok/s elapsed 9.0m
+step 900/16820 loss 2.349 lr 9.97e-04 13,373 tok/s elapsed 9.5m
+step 950/16820 loss 2.227 lr 9.97e-04 14,426 tok/s elapsed 9.9m
+step 1000/16820 loss 2.252 lr 9.96e-04 12,868 tok/s elapsed 10.5m
+EVAL step 1000 val_loss 2.1956 ppl 8.99
+step 1050/16820 loss 2.149 lr 9.95e-04 11,222 tok/s elapsed 11.1m
+step 1100/16820 loss 2.181 lr 9.95e-04 12,825 tok/s elapsed 11.6m
+step 1150/16820 loss 2.181 lr 9.94e-04 13,269 tok/s elapsed 12.1m
+step 1200/16820 loss 2.145 lr 9.93e-04 13,273 tok/s elapsed 12.6m
+step 1250/16820 loss 2.055 lr 9.93e-04 13,962 tok/s elapsed 13.1m
+EVAL step 1250 val_loss 2.1073 ppl 8.23
+step 1300/16820 loss 2.055 lr 9.92e-04 11,858 tok/s elapsed 13.7m
+step 1350/16820 loss 2.153 lr 9.91e-04 14,329 tok/s elapsed 14.2m
+step 1400/16820 loss 2.051 lr 9.90e-04 14,373 tok/s elapsed 14.7m
+step 1450/16820 loss 2.114 lr 9.89e-04 14,899 tok/s elapsed 15.1m
+step 1500/16820 loss 2.008 lr 9.88e-04 15,423 tok/s elapsed 15.6m
+EVAL step 1500 val_loss 2.0388 ppl 7.68
+step 1550/16820 loss 2.096 lr 9.87e-04 13,191 tok/s elapsed 16.1m
+step 1600/16820 loss 1.982 lr 9.86e-04 14,880 tok/s elapsed 16.5m
+step 1650/16820 loss 2.157 lr 9.85e-04 14,117 tok/s elapsed 17.0m
+step 1700/16820 loss 1.911 lr 9.84e-04 14,984 tok/s elapsed 17.5m
+step 1750/16820 loss 1.978 lr 9.83e-04 14,263 tok/s elapsed 18.0m
+EVAL step 1750 val_loss 1.9976 ppl 7.37
+step 1800/16820 loss 1.961 lr 9.82e-04 13,302 tok/s elapsed 18.5m
+step 1850/16820 loss 1.873 lr 9.81e-04 14,051 tok/s elapsed 19.0m
+step 1900/16820 loss 1.887 lr 9.79e-04 13,961 tok/s elapsed 19.4m
+step 1950/16820 loss 1.907 lr 9.78e-04 14,063 tok/s elapsed 19.9m
+step 2000/16820 loss 1.954 lr 9.77e-04 14,592 tok/s elapsed 20.4m
+EVAL step 2000 val_loss 1.9543 ppl 7.06
+step 2050/16820 loss 1.922 lr 9.75e-04 12,813 tok/s elapsed 20.9m
+step 2100/16820 loss 1.844 lr 9.74e-04 12,920 tok/s elapsed 21.5m
+step 2150/16820 loss 1.962 lr 9.72e-04 14,220 tok/s elapsed 21.9m
+step 2200/16820 loss 1.873 lr 9.71e-04 13,573 tok/s elapsed 22.4m
+step 2250/16820 loss 1.911 lr 9.69e-04 14,286 tok/s elapsed 22.9m
+EVAL step 2250 val_loss 1.9228 ppl 6.84
+step 2300/16820 loss 1.960 lr 9.68e-04 11,111 tok/s elapsed 23.5m
+step 2350/16820 loss 2.043 lr 9.66e-04 13,664 tok/s elapsed 24.0m
+step 2400/16820 loss 1.904 lr 9.65e-04 13,072 tok/s elapsed 24.6m
+step 2450/16820 loss 2.000 lr 9.63e-04 14,098 tok/s elapsed 25.0m
+step 2500/16820 loss 1.951 lr 9.61e-04 13,879 tok/s elapsed 25.5m
+EVAL step 2500 val_loss 1.8965 ppl 6.66
+step 2550/16820 loss 1.851 lr 9.59e-04 12,467 tok/s elapsed 26.1m
+step 2600/16820 loss 1.879 lr 9.58e-04 12,967 tok/s elapsed 26.6m
+step 2650/16820 loss 1.804 lr 9.56e-04 13,766 tok/s elapsed 27.1m
+step 2700/16820 loss 1.972 lr 9.54e-04 14,095 tok/s elapsed 27.6m
+step 2750/16820 loss 1.991 lr 9.52e-04 12,318 tok/s elapsed 28.1m
+EVAL step 2750 val_loss 1.8689 ppl 6.48
+step 2800/16820 loss 1.915 lr 9.50e-04 11,744 tok/s elapsed 28.7m
+step 2850/16820 loss 1.870 lr 9.48e-04 13,645 tok/s elapsed 29.2m
+step 2900/16820 loss 1.929 lr 9.46e-04 14,568 tok/s elapsed 29.7m
+step 2950/16820 loss 1.822 lr 9.44e-04 13,805 tok/s elapsed 30.2m
+step 3000/16820 loss 1.856 lr 9.42e-04 15,545 tok/s elapsed 30.6m
+EVAL step 3000 val_loss 1.8469 ppl 6.34
+step 3050/16820 loss 1.887 lr 9.40e-04 11,969 tok/s elapsed 31.2m
+step 3100/16820 loss 1.830 lr 9.38e-04 14,923 tok/s elapsed 31.7m
+step 3150/16820 loss 1.779 lr 9.36e-04 14,698 tok/s elapsed 32.1m
+step 3200/16820 loss 1.870 lr 9.33e-04 14,683 tok/s elapsed 32.6m
+step 3250/16820 loss 1.942 lr 9.31e-04 13,359 tok/s elapsed 33.1m
+EVAL step 3250 val_loss 1.8322 ppl 6.25
+step 3300/16820 loss 1.806 lr 9.29e-04 12,557 tok/s elapsed 33.6m
+step 3350/16820 loss 1.867 lr 9.26e-04 13,980 tok/s elapsed 34.1m
+step 3400/16820 loss 1.828 lr 9.24e-04 12,185 tok/s elapsed 34.7m
+step 3450/16820 loss 1.839 lr 9.22e-04 13,792 tok/s elapsed 35.2m
+step 3500/16820 loss 1.805 lr 9.19e-04 13,313 tok/s elapsed 35.7m
+EVAL step 3500 val_loss 1.8148 ppl 6.14
+step 3550/16820 loss 1.860 lr 9.17e-04 12,089 tok/s elapsed 36.3m
+step 3600/16820 loss 1.726 lr 9.14e-04 13,186 tok/s elapsed 36.8m
+step 3650/16820 loss 1.758 lr 9.12e-04 14,103 tok/s elapsed 37.3m
+step 3700/16820 loss 1.880 lr 9.09e-04 14,682 tok/s elapsed 37.7m
+step 3750/16820 loss 1.843 lr 9.07e-04 13,929 tok/s elapsed 38.2m
+EVAL step 3750 val_loss 1.7962 ppl 6.03
+step 3800/16820 loss 1.753 lr 9.04e-04 14,090 tok/s elapsed 38.7m
+step 3850/16820 loss 1.827 lr 9.01e-04 14,391 tok/s elapsed 39.2m
+step 3900/16820 loss 1.766 lr 8.99e-04 14,993 tok/s elapsed 39.6m
+step 3950/16820 loss 1.746 lr 8.96e-04 14,361 tok/s elapsed 40.1m
+step 4000/16820 loss 1.696 lr 8.93e-04 14,610 tok/s elapsed 40.6m
+EVAL step 4000 val_loss 1.7853 ppl 5.96
+step 4050/16820 loss 1.841 lr 8.90e-04 12,237 tok/s elapsed 41.1m
+step 4100/16820 loss 1.780 lr 8.88e-04 15,047 tok/s elapsed 41.6m
+step 4150/16820 loss 1.788 lr 8.85e-04 14,581 tok/s elapsed 42.1m
+step 4200/16820 loss 1.727 lr 8.82e-04 14,763 tok/s elapsed 42.5m
+step 4250/16820 loss 1.713 lr 8.79e-04 14,454 tok/s elapsed 43.0m
+EVAL step 4250 val_loss 1.7699 ppl 5.87
+step 4300/16820 loss 1.764 lr 8.76e-04 13,213 tok/s elapsed 43.5m
+step 4350/16820 loss 1.781 lr 8.73e-04 14,157 tok/s elapsed 44.0m
+step 4400/16820 loss 1.779 lr 8.70e-04 14,067 tok/s elapsed 44.5m
+step 4450/16820 loss 1.773 lr 8.67e-04 13,995 tok/s elapsed 45.0m
+step 4500/16820 loss 1.743 lr 8.64e-04 15,535 tok/s elapsed 45.4m
+EVAL step 4500 val_loss 1.7571 ppl 5.80
+step 4550/16820 loss 1.797 lr 8.61e-04 12,418 tok/s elapsed 45.9m
+step 4600/16820 loss 1.842 lr 8.58e-04 13,928 tok/s elapsed 46.4m
+step 4650/16820 loss 1.611 lr 8.55e-04 13,560 tok/s elapsed 46.9m
+step 4700/16820 loss 1.760 lr 8.51e-04 14,653 tok/s elapsed 47.4m
+step 4750/16820 loss 1.773 lr 8.48e-04 14,801 tok/s elapsed 47.9m
+EVAL step 4750 val_loss 1.7492 ppl 5.75
+step 4800/16820 loss 1.673 lr 8.45e-04 12,974 tok/s elapsed 48.4m
+step 4850/16820 loss 1.754 lr 8.42e-04 15,209 tok/s elapsed 48.8m
+step 4900/16820 loss 1.653 lr 8.39e-04 16,189 tok/s elapsed 49.3m
+step 4950/16820 loss 1.791 lr 8.35e-04 15,525 tok/s elapsed 49.7m
+step 5000/16820 loss 1.721 lr 8.32e-04 15,435 tok/s elapsed 50.1m
+EVAL step 5000 val_loss 1.7381 ppl 5.69
+step 5050/16820 loss 1.809 lr 8.29e-04 13,385 tok/s elapsed 50.7m
+step 5100/16820 loss 1.736 lr 8.25e-04 14,145 tok/s elapsed 51.1m
+step 5150/16820 loss 1.779 lr 8.22e-04 15,487 tok/s elapsed 51.6m
+step 5200/16820 loss 1.712 lr 8.18e-04 14,173 tok/s elapsed 52.1m
+step 5250/16820 loss 1.672 lr 8.15e-04 14,553 tok/s elapsed 52.5m
+EVAL step 5250 val_loss 1.7252 ppl 5.61
+step 5300/16820 loss 1.737 lr 8.11e-04 11,622 tok/s elapsed 53.1m
+step 5350/16820 loss 1.691 lr 8.08e-04 14,070 tok/s elapsed 53.6m
+step 5400/16820 loss 1.659 lr 8.04e-04 14,644 tok/s elapsed 54.1m
+step 5450/16820 loss 1.629 lr 8.01e-04 14,449 tok/s elapsed 54.5m
+step 5500/16820 loss 1.670 lr 7.97e-04 15,961 tok/s elapsed 55.0m
+EVAL step 5500 val_loss 1.7144 ppl 5.55
+step 5550/16820 loss 1.708 lr 7.94e-04 13,267 tok/s elapsed 55.5m
+step 5600/16820 loss 1.785 lr 7.90e-04 15,224 tok/s elapsed 55.9m
+step 5650/16820 loss 1.798 lr 7.87e-04 16,769 tok/s elapsed 56.3m
+step 5700/16820 loss 1.778 lr 7.83e-04 16,818 tok/s elapsed 56.7m
+step 5750/16820 loss 1.632 lr 7.79e-04 16,719 tok/s elapsed 57.2m
+EVAL step 5750 val_loss 1.7044 ppl 5.50
+step 5800/16820 loss 1.612 lr 7.75e-04 14,080 tok/s elapsed 57.6m
+step 5850/16820 loss 1.677 lr 7.72e-04 14,743 tok/s elapsed 58.1m
+step 5900/16820 loss 1.700 lr 7.68e-04 15,128 tok/s elapsed 58.6m
+step 5950/16820 loss 1.749 lr 7.64e-04 15,361 tok/s elapsed 59.0m
+step 6000/16820 loss 1.641 lr 7.61e-04 15,571 tok/s elapsed 59.4m
+EVAL step 6000 val_loss 1.6959 ppl 5.45
+step 6050/16820 loss 1.691 lr 7.57e-04 13,263 tok/s elapsed 60.0m
+step 6100/16820 loss 1.707 lr 7.53e-04 13,265 tok/s elapsed 60.5m
+step 6150/16820 loss 1.634 lr 7.49e-04 13,889 tok/s elapsed 61.0m
+step 6200/16820 loss 1.711 lr 7.45e-04 14,735 tok/s elapsed 61.4m
+step 6250/16820 loss 1.653 lr 7.41e-04 14,240 tok/s elapsed 61.9m
+EVAL step 6250 val_loss 1.6904 ppl 5.42
+step 6300/16820 loss 1.580 lr 7.38e-04 12,772 tok/s elapsed 62.4m
+step 6350/16820 loss 1.665 lr 7.34e-04 14,278 tok/s elapsed 62.9m
+step 6400/16820 loss 1.657 lr 7.30e-04 13,228 tok/s elapsed 63.4m
+step 6450/16820 loss 1.723 lr 7.26e-04 13,796 tok/s elapsed 63.9m
+step 6500/16820 loss 1.673 lr 7.22e-04 14,791 tok/s elapsed 64.4m
+EVAL step 6500 val_loss 1.6792 ppl 5.36
+step 6550/16820 loss 1.702 lr 7.18e-04 12,821 tok/s elapsed 64.9m
+step 6600/16820 loss 1.753 lr 7.14e-04 14,702 tok/s elapsed 65.4m
+step 6650/16820 loss 1.611 lr 7.10e-04 15,610 tok/s elapsed 65.8m
+step 6700/16820 loss 1.672 lr 7.06e-04 15,034 tok/s elapsed 66.3m
+step 6750/16820 loss 1.678 lr 7.02e-04 15,669 tok/s elapsed 66.7m
+EVAL step 6750 val_loss 1.6709 ppl 5.32
+step 6800/16820 loss 1.623 lr 6.98e-04 13,329 tok/s elapsed 67.2m
+step 6850/16820 loss 1.731 lr 6.94e-04 13,812 tok/s elapsed 67.7m
+step 6900/16820 loss 1.673 lr 6.90e-04 14,379 tok/s elapsed 68.2m
+step 6950/16820 loss 1.654 lr 6.86e-04 14,798 tok/s elapsed 68.7m
+step 7000/16820 loss 1.691 lr 6.82e-04 12,837 tok/s elapsed 69.2m
+EVAL step 7000 val_loss 1.6622 ppl 5.27
+step 7050/16820 loss 1.731 lr 6.77e-04 12,282 tok/s elapsed 69.7m
+step 7100/16820 loss 1.569 lr 6.73e-04 13,393 tok/s elapsed 70.3m
+step 7150/16820 loss 1.643 lr 6.69e-04 13,050 tok/s elapsed 70.8m
+step 7200/16820 loss 1.663 lr 6.65e-04 13,800 tok/s elapsed 71.3m
+step 7250/16820 loss 1.681 lr 6.61e-04 14,062 tok/s elapsed 71.8m
+EVAL step 7250 val_loss 1.6557 ppl 5.24
+step 7300/16820 loss 1.712 lr 6.57e-04 12,829 tok/s elapsed 72.3m
+step 7350/16820 loss 1.558 lr 6.53e-04 14,246 tok/s elapsed 72.8m
+step 7400/16820 loss 1.558 lr 6.48e-04 14,450 tok/s elapsed 73.2m
+step 7450/16820 loss 1.634 lr 6.44e-04 14,255 tok/s elapsed 73.7m
+step 7500/16820 loss 1.617 lr 6.40e-04 13,888 tok/s elapsed 74.2m
+EVAL step 7500 val_loss 1.6472 ppl 5.19
+step 7550/16820 loss 1.686 lr 6.36e-04 12,033 tok/s elapsed 74.8m
+step 7600/16820 loss 1.630 lr 6.32e-04 13,308 tok/s elapsed 75.3m
+step 7650/16820 loss 1.681 lr 6.27e-04 13,531 tok/s elapsed 75.8m
+step 7700/16820 loss 1.621 lr 6.23e-04 14,047 tok/s elapsed 76.3m
+step 7750/16820 loss 1.560 lr 6.19e-04 15,433 tok/s elapsed 76.7m
+EVAL step 7750 val_loss 1.6415 ppl 5.16
+step 7800/16820 loss 1.595 lr 6.15e-04 11,896 tok/s elapsed 77.3m
+step 7850/16820 loss 1.641 lr 6.11e-04 13,806 tok/s elapsed 77.8m
+step 7900/16820 loss 1.702 lr 6.06e-04 14,562 tok/s elapsed 78.3m
+step 7950/16820 loss 1.618 lr 6.02e-04 14,994 tok/s elapsed 78.7m
+step 8000/16820 loss 1.701 lr 5.98e-04 15,722 tok/s elapsed 79.1m
+EVAL step 8000 val_loss 1.6343 ppl 5.13
+step 8050/16820 loss 1.639 lr 5.94e-04 13,396 tok/s elapsed 79.7m
+step 8100/16820 loss 1.643 lr 5.89e-04 15,719 tok/s elapsed 80.1m
+step 8150/16820 loss 1.636 lr 5.85e-04 15,531 tok/s elapsed 80.5m
+step 8200/16820 loss 1.607 lr 5.81e-04 14,769 tok/s elapsed 81.0m
+step 8250/16820 loss 1.652 lr 5.77e-04 15,804 tok/s elapsed 81.4m
+EVAL step 8250 val_loss 1.6253 ppl 5.08
+step 8300/16820 loss 1.608 lr 5.72e-04 12,942 tok/s elapsed 82.0m
+step 8350/16820 loss 1.659 lr 5.68e-04 15,517 tok/s elapsed 82.4m
+step 8400/16820 loss 1.651 lr 5.64e-04 15,277 tok/s elapsed 82.8m
+step 8450/16820 loss 1.551 lr 5.59e-04 15,921 tok/s elapsed 83.3m
+step 8500/16820 loss 1.558 lr 5.55e-04 15,288 tok/s elapsed 83.7m
+EVAL step 8500 val_loss 1.6178 ppl 5.04
+step 8550/16820 loss 1.714 lr 5.51e-04 13,447 tok/s elapsed 84.2m
+step 8600/16820 loss 1.559 lr 5.47e-04 14,990 tok/s elapsed 84.7m
+step 8650/16820 loss 1.613 lr 5.42e-04 14,822 tok/s elapsed 85.1m
+step 8700/16820 loss 1.576 lr 5.38e-04 15,383 tok/s elapsed 85.6m
+step 8750/16820 loss 1.506 lr 5.34e-04 15,361 tok/s elapsed 86.0m
+EVAL step 8750 val_loss 1.6116 ppl 5.01
+step 8800/16820 loss 1.669 lr 5.29e-04 13,348 tok/s elapsed 86.5m
+step 8850/16820 loss 1.622 lr 5.25e-04 15,560 tok/s elapsed 87.0m
+step 8900/16820 loss 1.626 lr 5.21e-04 14,864 tok/s elapsed 87.4m
+step 8950/16820 loss 1.637 lr 5.17e-04 14,740 tok/s elapsed 87.9m
+step 9000/16820 loss 1.568 lr 5.12e-04 14,102 tok/s elapsed 88.4m
+EVAL step 9000 val_loss 1.6067 ppl 4.99
+step 9050/16820 loss 1.518 lr 5.08e-04 14,046 tok/s elapsed 88.9m
+step 9100/16820 loss 1.594 lr 5.04e-04 15,280 tok/s elapsed 89.3m
+step 9150/16820 loss 1.562 lr 5.00e-04 14,956 tok/s elapsed 89.8m
+step 9200/16820 loss 1.575 lr 4.95e-04 15,356 tok/s elapsed 90.2m
+step 9250/16820 loss 1.614 lr 4.91e-04 14,803 tok/s elapsed 90.7m
+EVAL step 9250 val_loss 1.5991 ppl 4.95
+step 9300/16820 loss 1.535 lr 4.87e-04 12,939 tok/s elapsed 91.2m
+step 9350/16820 loss 1.646 lr 4.83e-04 14,153 tok/s elapsed 91.7m
+step 9400/16820 loss 1.633 lr 4.78e-04 15,282 tok/s elapsed 92.1m
+step 9450/16820 loss 1.565 lr 4.74e-04 16,164 tok/s elapsed 92.6m
+step 9500/16820 loss 1.532 lr 4.70e-04 16,370 tok/s elapsed 93.0m
+EVAL step 9500 val_loss 1.5903 ppl 4.91
+step 9550/16820 loss 1.606 lr 4.66e-04 13,549 tok/s elapsed 93.5m
+step 9600/16820 loss 1.657 lr 4.62e-04 15,171 tok/s elapsed 93.9m
+step 9650/16820 loss 1.661 lr 4.57e-04 14,514 tok/s elapsed 94.4m
+step 9700/16820 loss 1.537 lr 4.53e-04 15,787 tok/s elapsed 94.8m
+step 9750/16820 loss 1.536 lr 4.49e-04 14,579 tok/s elapsed 95.3m
+EVAL step 9750 val_loss 1.5851 ppl 4.88
+step 9800/16820 loss 1.473 lr 4.45e-04 12,468 tok/s elapsed 95.8m
+step 9850/16820 loss 1.501 lr 4.41e-04 14,365 tok/s elapsed 96.3m
+step 9900/16820 loss 1.599 lr 4.37e-04 15,123 tok/s elapsed 96.8m
+step 9950/16820 loss 1.535 lr 4.32e-04 15,381 tok/s elapsed 97.2m
+step 10000/16820 loss 1.684 lr 4.28e-04 14,920 tok/s elapsed 97.7m
+EVAL step 10000 val_loss 1.5793 ppl 4.85
+step 10050/16820 loss 1.518 lr 4.24e-04 12,675 tok/s elapsed 98.2m
+step 10100/16820 loss 1.552 lr 4.20e-04 15,166 tok/s elapsed 98.7m
+step 10150/16820 loss 1.546 lr 4.16e-04 14,788 tok/s elapsed 99.1m
+step 10200/16820 loss 1.558 lr 4.12e-04 13,848 tok/s elapsed 99.6m
+step 10250/16820 loss 1.555 lr 4.08e-04 14,341 tok/s elapsed 100.1m
+EVAL step 10250 val_loss 1.5724 ppl 4.82
+step 10300/16820 loss 1.557 lr 4.04e-04 13,250 tok/s elapsed 100.6m
+step 10350/16820 loss 1.552 lr 4.00e-04 14,148 tok/s elapsed 101.1m
+step 10400/16820 loss 1.576 lr 3.96e-04 13,396 tok/s elapsed 101.6m
+step 10450/16820 loss 1.547 lr 3.92e-04 14,519 tok/s elapsed 102.1m
+step 10500/16820 loss 1.620 lr 3.88e-04 13,729 tok/s elapsed 102.6m
+EVAL step 10500 val_loss 1.5678 ppl 4.80
+step 10550/16820 loss 1.519 lr 3.84e-04 11,905 tok/s elapsed 103.1m
+step 10600/16820 loss 1.508 lr 3.80e-04 14,257 tok/s elapsed 103.6m
+step 10650/16820 loss 1.592 lr 3.76e-04 14,892 tok/s elapsed 104.1m
+step 10700/16820 loss 1.524 lr 3.72e-04 15,137 tok/s elapsed 104.5m
+step 10750/16820 loss 1.621 lr 3.68e-04 14,259 tok/s elapsed 105.0m
+EVAL step 10750 val_loss 1.5596 ppl 4.76
+step 10800/16820 loss 1.607 lr 3.64e-04 12,413 tok/s elapsed 105.6m
+step 10850/16820 loss 1.637 lr 3.60e-04 12,927 tok/s elapsed 106.1m
+step 10900/16820 loss 1.498 lr 3.56e-04 14,183 tok/s elapsed 106.6m
+step 10950/16820 loss 1.539 lr 3.52e-04 15,708 tok/s elapsed 107.0m
+step 11000/16820 loss 1.571 lr 3.49e-04 15,495 tok/s elapsed 107.4m
+EVAL step 11000 val_loss 1.5530 ppl 4.73
+step 11050/16820 loss 1.463 lr 3.45e-04 13,535 tok/s elapsed 107.9m
+step 11100/16820 loss 1.600 lr 3.41e-04 15,663 tok/s elapsed 108.4m
+step 11150/16820 loss 1.572 lr 3.37e-04 16,151 tok/s elapsed 108.8m
+step 11200/16820 loss 1.616 lr 3.33e-04 15,838 tok/s elapsed 109.2m
+step 11250/16820 loss 1.517 lr 3.30e-04 15,220 tok/s elapsed 109.7m
+EVAL step 11250 val_loss 1.5490 ppl 4.71
+step 11300/16820 loss 1.518 lr 3.26e-04 13,418 tok/s elapsed 110.2m
+step 11350/16820 loss 1.567 lr 3.22e-04 15,241 tok/s elapsed 110.6m
+step 11400/16820 loss 1.587 lr 3.19e-04 14,757 tok/s elapsed 111.1m
+step 11450/16820 loss 1.503 lr 3.15e-04 14,133 tok/s elapsed 111.6m
+step 11500/16820 loss 1.525 lr 3.11e-04 14,569 tok/s elapsed 112.1m
+EVAL step 11500 val_loss 1.5430 ppl 4.68
+step 11550/16820 loss 1.433 lr 3.08e-04 12,236 tok/s elapsed 112.6m
+step 11600/16820 loss 1.577 lr 3.04e-04 13,353 tok/s elapsed 113.1m
+step 11650/16820 loss 1.598 lr 3.01e-04 14,134 tok/s elapsed 113.6m
+step 11700/16820 loss 1.493 lr 2.97e-04 14,243 tok/s elapsed 114.1m
+step 11750/16820 loss 1.610 lr 2.93e-04 13,051 tok/s elapsed 114.6m
+EVAL step 11750 val_loss 1.5384 ppl 4.66
+step 11800/16820 loss 1.520 lr 2.90e-04 12,110 tok/s elapsed 115.2m
+step 11850/16820 loss 1.582 lr 2.86e-04 14,667 tok/s elapsed 115.6m
+step 11900/16820 loss 1.485 lr 2.83e-04 12,716 tok/s elapsed 116.2m
+step 11950/16820 loss 1.505 lr 2.80e-04 14,203 tok/s elapsed 116.7m
+step 12000/16820 loss 1.561 lr 2.76e-04 14,573 tok/s elapsed 117.1m
+EVAL step 12000 val_loss 1.5330 ppl 4.63
+step 12050/16820 loss 1.528 lr 2.73e-04 13,419 tok/s elapsed 117.6m
+step 12100/16820 loss 1.530 lr 2.69e-04 14,949 tok/s elapsed 118.1m
+step 12150/16820 loss 1.560 lr 2.66e-04 15,189 tok/s elapsed 118.5m
+step 12200/16820 loss 1.500 lr 2.63e-04 16,189 tok/s elapsed 119.0m
+step 12250/16820 loss 1.543 lr 2.60e-04 15,409 tok/s elapsed 119.4m
+EVAL step 12250 val_loss 1.5291 ppl 4.61
+step 12300/16820 loss 1.556 lr 2.56e-04 12,473 tok/s elapsed 120.0m
+step 12350/16820 loss 1.600 lr 2.53e-04 14,242 tok/s elapsed 120.4m
+step 12400/16820 loss 1.545 lr 2.50e-04 15,685 tok/s elapsed 120.9m
+step 12450/16820 loss 1.525 lr 2.47e-04 14,765 tok/s elapsed 121.3m
+step 12500/16820 loss 1.534 lr 2.44e-04 15,070 tok/s elapsed 121.8m
+EVAL step 12500 val_loss 1.5231 ppl 4.59
+step 12550/16820 loss 1.512 lr 2.40e-04 11,944 tok/s elapsed 122.4m
+step 12600/16820 loss 1.385 lr 2.37e-04 14,895 tok/s elapsed 122.8m
+step 12650/16820 loss 1.435 lr 2.34e-04 14,504 tok/s elapsed 123.3m
+step 12700/16820 loss 1.533 lr 2.31e-04 14,770 tok/s elapsed 123.7m
+step 12750/16820 loss 1.530 lr 2.28e-04 14,716 tok/s elapsed 124.2m
+EVAL step 12750 val_loss 1.5176 ppl 4.56
+step 12800/16820 loss 1.482 lr 2.25e-04 13,636 tok/s elapsed 124.7m
+step 12850/16820 loss 1.489 lr 2.22e-04 15,757 tok/s elapsed 125.1m
+step 12900/16820 loss 1.504 lr 2.19e-04 15,513 tok/s elapsed 125.6m
+step 12950/16820 loss 1.420 lr 2.16e-04 15,683 tok/s elapsed 126.0m
+step 13000/16820 loss 1.531 lr 2.14e-04 14,962 tok/s elapsed 126.5m
+EVAL step 13000 val_loss 1.5152 ppl 4.55
+step 13050/16820 loss 1.508 lr 2.11e-04 13,707 tok/s elapsed 127.0m
+step 13100/16820 loss 1.560 lr 2.08e-04 16,979 tok/s elapsed 127.4m
+step 13150/16820 loss 1.613 lr 2.05e-04 15,787 tok/s elapsed 127.8m
+step 13200/16820 loss 1.468 lr 2.02e-04 16,167 tok/s elapsed 128.2m
+step 13250/16820 loss 1.479 lr 2.00e-04 16,930 tok/s elapsed 128.6m
+EVAL step 13250 val_loss 1.5092 ppl 4.52
+step 13300/16820 loss 1.528 lr 1.97e-04 14,381 tok/s elapsed 129.1m
+step 13350/16820 loss 1.572 lr 1.94e-04 16,409 tok/s elapsed 129.5m
+step 13400/16820 loss 1.548 lr 1.92e-04 16,239 tok/s elapsed 129.9m
+step 13450/16820 loss 1.478 lr 1.89e-04 15,833 tok/s elapsed 130.4m
+step 13500/16820 loss 1.624 lr 1.87e-04 16,227 tok/s elapsed 130.8m
+EVAL step 13500 val_loss 1.5051 ppl 4.50
+step 13550/16820 loss 1.479 lr 1.84e-04 13,827 tok/s elapsed 131.3m
+step 13600/16820 loss 1.476 lr 1.82e-04 15,732 tok/s elapsed 131.7m
+step 13650/16820 loss 1.410 lr 1.79e-04 16,404 tok/s elapsed 132.1m
+step 13700/16820 loss 1.552 lr 1.77e-04 14,815 tok/s elapsed 132.6m
+step 13750/16820 loss 1.411 lr 1.75e-04 15,305 tok/s elapsed 133.0m
+EVAL step 13750 val_loss 1.5019 ppl 4.49
+step 13800/16820 loss 1.460 lr 1.72e-04 14,475 tok/s elapsed 133.5m
+step 13850/16820 loss 1.525 lr 1.70e-04 14,509 tok/s elapsed 134.0m
+step 13900/16820 loss 1.473 lr 1.68e-04 15,784 tok/s elapsed 134.4m
+step 13950/16820 loss 1.482 lr 1.65e-04 14,668 tok/s elapsed 134.9m
+step 14000/16820 loss 1.470 lr 1.63e-04 14,335 tok/s elapsed 135.4m
+EVAL step 14000 val_loss 1.4983 ppl 4.47
+step 14050/16820 loss 1.517 lr 1.61e-04 13,022 tok/s elapsed 135.9m
+step 14100/16820 loss 1.472 lr 1.59e-04 15,086 tok/s elapsed 136.3m
+step 14150/16820 loss 1.482 lr 1.57e-04 16,103 tok/s elapsed 136.8m
+step 14200/16820 loss 1.407 lr 1.55e-04 16,628 tok/s elapsed 137.2m
+step 14250/16820 loss 1.489 lr 1.53e-04 16,325 tok/s elapsed 137.6m
+EVAL step 14250 val_loss 1.4934 ppl 4.45
+step 14300/16820 loss 1.516 lr 1.51e-04 13,339 tok/s elapsed 138.1m
+step 14350/16820 loss 1.475 lr 1.49e-04 15,649 tok/s elapsed 138.5m
+step 14400/16820 loss 1.463 lr 1.47e-04 15,371 tok/s elapsed 139.0m
+step 14450/16820 loss 1.533 lr 1.45e-04 15,296 tok/s elapsed 139.4m
+step 14500/16820 loss 1.486 lr 1.43e-04 15,787 tok/s elapsed 139.9m
+EVAL step 14500 val_loss 1.4898 ppl 4.44
+step 14550/16820 loss 1.431 lr 1.41e-04 13,704 tok/s elapsed 140.4m
+step 14600/16820 loss 1.404 lr 1.40e-04 15,852 tok/s elapsed 140.8m
+step 14650/16820 loss 1.459 lr 1.38e-04 15,836 tok/s elapsed 141.2m
+step 14700/16820 loss 1.600 lr 1.36e-04 16,406 tok/s elapsed 141.6m
+step 14750/16820 loss 1.552 lr 1.34e-04 16,653 tok/s elapsed 142.1m
+EVAL step 14750 val_loss 1.4864 ppl 4.42
+step 14800/16820 loss 1.454 lr 1.33e-04 13,600 tok/s elapsed 142.6m
+step 14850/16820 loss 1.453 lr 1.31e-04 15,710 tok/s elapsed 143.0m
+step 14900/16820 loss 1.448 lr 1.30e-04 16,376 tok/s elapsed 143.4m
+step 14950/16820 loss 1.465 lr 1.28e-04 15,952 tok/s elapsed 143.8m
+step 15000/16820 loss 1.430 lr 1.27e-04 15,451 tok/s elapsed 144.3m
+EVAL step 15000 val_loss 1.4849 ppl 4.41
+step 15050/16820 loss 1.480 lr 1.25e-04 13,608 tok/s elapsed 144.8m
+step 15100/16820 loss 1.443 lr 1.24e-04 15,560 tok/s elapsed 145.2m
+step 15150/16820 loss 1.489 lr 1.23e-04 16,385 tok/s elapsed 145.6m
+step 15200/16820 loss 1.471 lr 1.21e-04 15,512 tok/s elapsed 146.1m
+step 15250/16820 loss 1.503 lr 1.20e-04 13,597 tok/s elapsed 146.6m
+EVAL step 15250 val_loss 1.4814 ppl 4.40
+step 15300/16820 loss 1.531 lr 1.19e-04 12,648 tok/s elapsed 147.1m
+step 15350/16820 loss 1.395 lr 1.17e-04 14,764 tok/s elapsed 147.6m
+step 15400/16820 loss 1.449 lr 1.16e-04 14,933 tok/s elapsed 148.0m
+step 15450/16820 loss 1.479 lr 1.15e-04 15,371 tok/s elapsed 148.5m
+step 15500/16820 loss 1.478 lr 1.14e-04 14,265 tok/s elapsed 149.0m
+EVAL step 15500 val_loss 1.4800 ppl 4.39
+step 15550/16820 loss 1.659 lr 1.13e-04 13,966 tok/s elapsed 149.4m
+step 15600/16820 loss 1.423 lr 1.12e-04 15,830 tok/s elapsed 149.9m
+step 15650/16820 loss 1.606 lr 1.11e-04 16,392 tok/s elapsed 150.3m
+step 15700/16820 loss 1.420 lr 1.10e-04 16,177 tok/s elapsed 150.7m
+step 15750/16820 loss 1.397 lr 1.09e-04 17,479 tok/s elapsed 151.1m
+EVAL step 15750 val_loss 1.4769 ppl 4.38
+step 15800/16820 loss 1.353 lr 1.08e-04 14,324 tok/s elapsed 151.6m
+step 15850/16820 loss 1.526 lr 1.08e-04 16,431 tok/s elapsed 152.0m
+step 15900/16820 loss 1.390 lr 1.07e-04 14,965 tok/s elapsed 152.5m
+step 15950/16820 loss 1.462 lr 1.06e-04 15,218 tok/s elapsed 152.9m
+step 16000/16820 loss 1.457 lr 1.05e-04 14,478 tok/s elapsed 153.4m
+EVAL step 16000 val_loss 1.4749 ppl 4.37
+step 16050/16820 loss 1.514 lr 1.05e-04 12,291 tok/s elapsed 153.9m
+step 16100/16820 loss 1.524 lr 1.04e-04 15,142 tok/s elapsed 154.4m
+step 16150/16820 loss 1.552 lr 1.04e-04 16,207 tok/s elapsed 154.8m
+step 16200/16820 loss 1.510 lr 1.03e-04 15,520 tok/s elapsed 155.2m
+step 16250/16820 loss 1.533 lr 1.03e-04 14,591 tok/s elapsed 155.7m
+EVAL step 16250 val_loss 1.4736 ppl 4.36
+step 16300/16820 loss 1.374 lr 1.02e-04 13,645 tok/s elapsed 156.2m
+step 16350/16820 loss 1.506 lr 1.02e-04 15,147 tok/s elapsed 156.7m
+step 16400/16820 loss 1.357 lr 1.01e-04 15,029 tok/s elapsed 157.1m
+step 16450/16820 loss 1.471 lr 1.01e-04 15,215 tok/s elapsed 157.6m
+step 16500/16820 loss 1.469 lr 1.01e-04 15,804 tok/s elapsed 158.0m
+EVAL step 16500 val_loss 1.4731 ppl 4.36
+step 16550/16820 loss 1.400 lr 1.01e-04 14,376 tok/s elapsed 158.5m
+step 16600/16820 loss 1.441 lr 1.00e-04 15,517 tok/s elapsed 158.9m
+step 16650/16820 loss 1.491 lr 1.00e-04 15,520 tok/s elapsed 159.3m
+step 16700/16820 loss 1.468 lr 1.00e-04 15,161 tok/s elapsed 159.8m
+step 16750/16820 loss 1.448 lr 1.00e-04 14,551 tok/s elapsed 160.3m
+EVAL step 16750 val_loss 1.4709 ppl 4.35
+step 16800/16820 loss 1.422 lr 1.00e-04 13,819 tok/s elapsed 160.8m
+EVAL step 16820 val_loss 1.4704 ppl 4.35
+DONE step 16820 best_val 1.4704 time 2.68h

@@ -1,0 +1,8 @@
+stories: train 732,091  val 27,630
+tokenizer saved, vocab 4096
+train: 148,827,276 tokens (3.95 chars/token)
+val: 5,578,295 tokens (3.96 chars/token)
+
+real	1m25.508s
+user	3m45.116s
+sys	0m7.013s

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+data/
+out/ckpt.pt
+out/qa_model_v2.pt
+out/stdout.txt
