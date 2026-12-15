@@ -80,3 +80,12 @@ A longer, Q&A-heavier run (`--steps 3000 --qa_batch 24 --story_batch 8`, not inc
 Limits: it is often wrong even on taught facts, it barely knows anything it was not taught, it
 says nothing sensible outside the world of children's stories, and on its own it rarely stops
 after one sentence, so `ask.py` shows the first sentence only.
+
+## License
+
+The code, the tokenizer, the Q&A facts in `qa_data.py` and the trained weights in `out/` are released
+under the [MIT License](LICENSE).
+
+The models were trained on [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories)
+(Eldan & Li, 2023), which is licensed under CDLA-Sharing-1.0. The dataset itself is not included in
+this repository; if you download and redistribute it, follow its license.
